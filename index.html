@@ -1,0 +1,1728 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UMMED GLOBAL ACADEMY | Giridih, Jharkhand</title>
+    <meta name="description" content="Official website of Ummed Global Academy, Sirnatand, PO Chatro, Giridih, Jharkhand. Inspiring Excellence, Building Futures. English Medium State Board School. Nursery to Class 10.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Top Utility Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-content">
+            <div class="contact-info">
+                <span><i class="fa-solid fa-phone"></i> +91 99551 88005</span>
+                <span><i class="fa-solid fa-envelope"></i> info@ummedglobal.edu.in</span>
+                <span class="location-text"><i class="fa-solid fa-location-dot"></i> Sirnatand, PO Chatro, Giridih, Jharkhand</span>
+            </div>
+            <div class="utility-links">
+                <!-- Search Bar inside top utility bar -->
+                <div class="top-search-wrapper">
+                    <input type="text" id="global-search-input" placeholder="Search website...">
+                    <button onclick="triggerGlobalSearch()" class="top-search-btn" aria-label="Search button"><i class="fa-solid fa-magnifying-glass"></i></button>
+                    <div id="search-results-dropdown" class="search-dropdown hidden"></div>
+                </div>
+                <button onclick="openModal('student-login-modal')" class="btn-portal"><i class="fa-solid fa-user-graduate"></i> Student Portal</button>
+                <button onclick="openModal('teacher-login-modal')" class="btn-portal"><i class="fa-solid fa-user-tie"></i> Teacher Portal</button>
+                <button onclick="openModal('admin-dashboard-modal')" class="btn-portal btn-admin"><i class="fa-solid fa-gauge-high"></i> Admin Panel</button>
+                <button id="theme-toggle-btn" onclick="toggleTheme()" class="btn-portal" title="Toggle Theme" aria-label="Toggle dark/light mode"><i class="fa-solid fa-moon"></i> Theme</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="#home" class="logo-area">
+                <img src="logo.png" alt="Ummed Global Academy Logo" class="school-logo-img">
+                <div class="school-branding">
+                    <h1 class="school-title">UMMED GLOBAL ACADEMY</h1>
+                    <p class="school-tagline">Inspiring Excellence, Building Futures</p>
+                </div>
+            </a>
+
+            <!-- Hamburger Icon for Mobile -->
+            <button class="mobile-nav-toggle" aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <!-- Navigation Links -->
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About Us</a></li>
+                    <li><a href="#admission" class="nav-link">Admission</a></li>
+                    <li><a href="#academics" class="nav-link">Academics</a></li>
+                    <li><a href="#results" class="nav-link">Results</a></li>
+                    <li><a href="#faculty" class="nav-link">Faculty</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#facilities" class="nav-link">Facilities</a></li>
+                    <li class="dropdown-item">
+                        <a href="#student-corner" class="nav-link">Corners <i class="fa-solid fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#student-corner">Student Corner</a></li>
+                            <li><a href="#parent-corner">Parent Corner</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#news-events" class="nav-link">News & Events</a></li>
+                    <li><a href="#contact" class="nav-link nav-contact-btn">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Global Ticker Notice -->
+    <div class="ticker-wrapper">
+        <div class="container ticker-container">
+            <span class="ticker-title"><i class="fa-solid fa-bullhorn animate-flash"></i> Announcements:</span>
+            <div class="ticker-scroll">
+                <div class="ticker-item-list" id="global-ticker-list">
+                    <!-- Dynamic Ticker Announcements -->
+                    <span class="ticker-item">Admissions Open for Academic Session 2026-27! Register Online now.</span>
+                    <span class="ticker-item">Annual Sports Meet scheduled for next month. Details in parent portal.</span>
+                    <span class="ticker-item">First Term Assessment results declared. Check via Results Search tab.</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content App Views -->
+    <main id="app-viewport">
+        
+        <!-- PAGE 1: HOME PAGE -->
+        <section id="home" class="page-view active">
+            <!-- Hero Banner Section -->
+            <div class="hero-banner" style="background-image: linear-gradient(rgba(15, 32, 39, 0.8), rgba(44, 83, 100, 0.7)), url('hero_bg.png');">
+                <div class="container hero-content">
+                    <span class="hero-badge"><i class="fa-solid fa-award"></i> Premier State Board Institution</span>
+                    <h2 class="hero-title animate-slide-up">UMMED GLOBAL ACADEMY</h2>
+                    <p class="hero-subtitle animate-slide-up-delayed">Providing Quality English-Medium Education to Empower Giridih's Youth</p>
+                    <p class="hero-location"><i class="fa-solid fa-location-dot"></i> Sirnatand, PO Chatro, PS Deori, Dist Giridih, Jharkhand - 815314</p>
+                    <div class="hero-actions">
+                        <a href="#admission" class="btn btn-gold btn-lg"><i class="fa-solid fa-file-signature"></i> Apply Online Now</a>
+                        <a href="#contact" class="btn btn-outline btn-lg"><i class="fa-solid fa-envelope-open-text"></i> Contact Admission Desk</a>
+                    </div>
+                </div>
+                <div class="hero-wave">
+                    <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                        <path d="M985.66,92.83C906.67,72,823.78,31,743.84,14.19c-82.26-17.34-168.06-16.33-250.45.39-57.84,11.73-114,31.07-172,41.86A600.21,600.21,0,0,1,0,27.35V120H1200V95.8C1132.19,118.92,1055.71,111.31,985.66,92.83Z" class="shape-fill"></path>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Welcome Principal Message -->
+            <div class="section-padding bg-white">
+                <div class="container grid grid-2">
+                    <div class="welcome-image-wrapper">
+                        <div class="image-frame-decor"></div>
+                        <img src="principal.png" alt="Principal of Ummed Global Academy" class="welcome-img">
+                        <div class="experience-card">
+                            <span class="exp-number">15+</span>
+                            <span class="exp-text">Years of Academic Leadership</span>
+                        </div>
+                    </div>
+                    <div class="welcome-text-wrapper">
+                        <span class="section-tagline">Principal's Welcome Message</span>
+                        <h2 class="section-title">Nurturing Minds, Shaping Tomorrow's Leaders</h2>
+                        <p class="welcome-message-quote">"At Ummed Global Academy, we believe that education is not merely the acquisition of knowledge, but the development of character, curiosity, and critical thinking. We strive to provide a safe, vibrant, and challenging environment where every student can discover their full potential and build a successful future."</p>
+                        <div class="principal-sign">
+                            <h4>Ashin Ansari</h4>
+                            <p>M.A, D.el.ed, ADCA, Principal, Ummed Global Academy</p>
+                        </div>
+                        <a href="#about" class="btn btn-blue"><i class="fa-solid fa-arrow-right"></i> Read Full Message</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- School Highlights Quick Grid -->
+            <div class="section-padding bg-light">
+                <div class="container text-center">
+                    <span class="section-tagline">Our Strengths</span>
+                    <h2 class="section-title">Ummed Global Highlights</h2>
+                    <div class="grid grid-4 highlights-grid">
+                        <div class="highlight-card">
+                            <div class="highlight-icon"><i class="fa-solid fa-user-graduate"></i></div>
+                            <h3>Academic Focus</h3>
+                            <p>Excellent English medium coaching tailored for rural talent in Jharkhand.</p>
+                        </div>
+                        <div class="highlight-card">
+                            <div class="highlight-icon"><i class="fa-solid fa-flask-vial"></i></div>
+                            <h3>Modern Labs</h3>
+                            <p>Equipped Science and Computer labs for hands-on learning experiences.</p>
+                        </div>
+                        <div class="highlight-card">
+                            <div class="highlight-icon"><i class="fa-solid fa-school-flag"></i></div>
+                            <h3>Premium Campus</h3>
+                            <p>Beautiful brick architecture, spacious classrooms, and library facilities.</p>
+                        </div>
+                        <div class="highlight-card">
+                            <div class="highlight-icon"><i class="fa-solid fa-hand-holding-hand"></i></div>
+                            <h3>Affordable Quality</h3>
+                            <p>High-quality international-standard education at highly affordable structures.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Statistics Counters -->
+            <div class="stats-section">
+                <div class="container grid grid-4 text-center">
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="850">0</div>
+                        <p class="stat-label"><i class="fa-solid fa-users"></i> Enrolled Students</p>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="35">0</div>
+                        <p class="stat-label"><i class="fa-solid fa-chalkboard-user"></i> Qualified Teachers</p>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="100">0</div>
+                        <p class="stat-label"><i class="fa-solid fa-graduation-cap"></i> Matric Success Rate %</p>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="15">0</div>
+                        <p class="stat-label"><i class="fa-solid fa-futbol"></i> Sports & Activities</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Why Choose Section -->
+            <div class="section-padding bg-white">
+                <div class="container grid grid-2 align-center">
+                    <div class="why-choose-content">
+                        <span class="section-tagline">Why Choose Us</span>
+                        <h2 class="section-title">The Foundation of Your Child's Success</h2>
+                        <p class="section-desc">We offer a unique combination of values, academics, and practical training that prepares children for the modern world while keeping them rooted in culture.</p>
+                        <ul class="why-choose-list">
+                            <li><i class="fa-solid fa-circle-check text-gold"></i> Personalized attention with optimal student-teacher ratios.</li>
+                            <li><i class="fa-solid fa-circle-check text-gold"></i> Dynamic activity-based curriculum starting from Nursery to Class 10.</li>
+                            <li><i class="fa-solid fa-circle-check text-gold"></i> Continuous feedback system via modern parent corner and regular SMS updates.</li>
+                            <li><i class="fa-solid fa-circle-check text-gold"></i> Regular exams and evaluation mapped strictly to state academic boards.</li>
+                            <li><i class="fa-solid fa-circle-check text-gold"></i> Safe campus with state-of-the-art round-the-clock supervision.</li>
+                        </ul>
+                        <a href="#admission" class="btn btn-gold"><i class="fa-solid fa-address-book"></i> Admission Enquiry</a>
+                    </div>
+                    <div class="why-choose-graphics">
+                        <div class="stacked-images">
+                            <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&q=80&w=600" alt="Students studying" class="stacked-img img-back">
+                            <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&q=80&w=600" alt="Classroom instruction" class="stacked-img img-front">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Latest News, Announcements & Events Panel -->
+            <div class="section-padding bg-light">
+                <div class="container grid grid-2">
+                    <!-- News Feed Box -->
+                    <div class="news-events-container-box">
+                        <div class="box-header">
+                            <h3><i class="fa-solid fa-newspaper text-gold"></i> Latest News</h3>
+                            <a href="#news-events" class="view-all-link">View All</a>
+                        </div>
+                        <div class="news-list-mini" id="home-news-list">
+                            <!-- Populated dynamically via JS -->
+                        </div>
+                    </div>
+                    <!-- Events List Box -->
+                    <div class="news-events-container-box">
+                        <div class="box-header">
+                            <h3><i class="fa-solid fa-calendar-days text-gold"></i> Upcoming Events</h3>
+                            <a href="#news-events" class="view-all-link">View All</a>
+                        </div>
+                        <div class="events-list-mini" id="home-events-list">
+                            <!-- Populated dynamically via JS -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gallery Preview Grid -->
+            <div class="section-padding bg-white text-center">
+                <div class="container">
+                    <span class="section-tagline">Visual Tour</span>
+                    <h2 class="section-title">Campus Chronicles</h2>
+                    <div class="gallery-preview-grid" id="home-gallery-preview">
+                        <!-- Populated dynamically via JS -->
+                    </div>
+                    <div class="margin-top-md">
+                        <a href="#gallery" class="btn btn-blue"><i class="fa-solid fa-images"></i> Browse Full Photo Gallery</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Parent Testimonials -->
+            <div class="section-padding bg-blue text-white">
+                <div class="container text-center">
+                    <span class="section-tagline color-gold">Testimonials</span>
+                    <h2 class="section-title text-white">What Parents & Students Say</h2>
+                    <div class="testimonial-slider-container">
+                        <div class="testimonial-slider" id="parent-testimonial-carousel">
+                            <!-- Single Testimonial Item -->
+                            <div class="testimonial-slide active">
+                                <p class="testimonial-quote">"Ummed Global Academy has transformed our child's outlook on learning. The quality of English instruction and the dedication of the science teachers are outstanding for Giridih district."</p>
+                                <h4 class="testimonial-author">Mr. Ramesh Chandra Mahato</h4>
+                                <p class="testimonial-author-sub">Parent of Class 8 Student</p>
+                            </div>
+                        </div>
+                        <div class="slider-controls">
+                            <button onclick="prevTestimonial()" class="slider-arrow"><i class="fa-solid fa-chevron-left"></i></button>
+                            <button onclick="nextTestimonial()" class="slider-arrow"><i class="fa-solid fa-chevron-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Call To Action -->
+            <div class="cta-banner">
+                <div class="container cta-content text-center">
+                    <h2>Admission Notice for Academic Session 2026 - 2027</h2>
+                    <p>Enquire today to secure your child's seat in Jharkhand's fastest growing premium English medium school.</p>
+                    <div class="cta-buttons">
+                        <a href="#admission" class="btn btn-gold btn-lg"><i class="fa-solid fa-pen-to-square"></i> Apply Admission</a>
+                        <button onclick="openModal('online-fee-payment-modal')" class="btn btn-outline btn-lg"><i class="fa-solid fa-credit-card"></i> Pay School Fees Online</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 2: ABOUT US -->
+        <section id="about" class="page-view">
+            <div class="subpage-header">
+                <div class="container">
+                    <h2>About Our Institution</h2>
+                    <ul class="breadcrumbs">
+                        <li><a href="#home">Home</a></li>
+                        <li><i class="fa-solid fa-chevron-right"></i></li>
+                        <li>About Us</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section-padding bg-white">
+                <div class="container">
+                    <div class="grid grid-2">
+                        <div class="history-content">
+                            <span class="section-tagline">Our Roots</span>
+                            <h2 class="section-title">School History & Origin</h2>
+                            <p>Founded in Giridih district, Jharkhand, <strong>Ummed Global Academy</strong> was established with the core vision of bridging the educational divide between urban centers and rural areas. Recognising the vast potential of local children, the founders embarked on a mission to build a premium school that integrates modern educational standards with strong cultural values.</p>
+                            <p>Over the years, the academy has grown from a humble primary block to a fully equipped secondary institution offering state board curriculum up to Class 10. Our school continues to represent hope ("Ummed") and excellence for hundreds of families in Giridih.</p>
+                        </div>
+                        <div class="vision-mission-wrapper">
+                            <div class="vision-box info-box-card">
+                                <h3><i class="fa-solid fa-eye text-gold"></i> Vision Statement</h3>
+                                <p>To be a beacon of excellence, fostering creative, self-reliant, and socially responsible citizens who will lead local and global communities toward progress and positive change.</p>
+                            </div>
+                            <div class="mission-box info-box-card">
+                                <h3><i class="fa-solid fa-bullseye text-gold"></i> Mission Statement</h3>
+                                <p>To provide high-quality English medium education utilizing technology, skilled educators, and a structured curriculum, ensuring that every rural child acquires the global competencies needed for future success.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Principal Detailed Message & Management Team -->
+            <div class="section-padding bg-light">
+                <div class="container">
+                    <div class="principal-message-detailed">
+                        <div class="principal-photo-card text-center">
+                            <img src="principal.png" alt="Principal Ashin Ansari" class="principal-msg-img">
+                            <h4>Ashin Ansari</h4>
+                            <p>Principal, M.A, D.el.ed, ADCA</p>
+                        </div>
+                        <div class="principal-message-body">
+                            <h3>Principal's Message to Parents & Students</h3>
+                            <p>Dear Parents, Students, and Well-wishers,</p>
+                            <p>It is my singular privilege to welcome you all to Ummed Global Academy. We serve as more than a school; we are a nurturing family where we cultivate values, responsibility, and an unquenchable thirst for knowledge.</p>
+                            <p>Our academic strategies are designed to support critical thinking over rote memorisation. By focusing on practical experiments, English communications, and computer literacy, we are preparing the children of Giridih to take up prestigious roles in higher education, administration, and technical disciplines globally.</p>
+                            <p>We thank you for placing your trust in us and invite you to collaborate actively in our journey towards inspiring excellence.</p>
+                            <p class="signature-line">Warm Regards,<br><strong>Ashin Ansari</strong></p>
+                        </div>
+                    </div>
+
+                    <div class="margin-top-lg text-center">
+                        <span class="section-tagline">Leadership</span>
+                        <h2 class="section-title">Our Management Team</h2>
+                        <div class="grid grid-3 management-grid">
+                            <div class="team-card">
+                                <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=250" alt="Founder Sri Ummed" class="team-img">
+                                <h4>Sri Ummed Singh</h4>
+                                <p class="team-role">Founder & Chairman</p>
+                            </div>
+                            <div class="team-card">
+                                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=250" alt="MD Smt Sunita" class="team-img">
+                                <h4>Smt. Sunita Devi</h4>
+                                <p class="team-role">Managing Director</p>
+                            </div>
+                            <div class="team-card">
+                                <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&q=80&w=250" alt="Academic Coordinator" class="team-img">
+                                <h4>Mr. Rakesh Verma</h4>
+                                <p class="team-role">Academic Coordinator</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Infrastructure & Core Values -->
+            <div class="section-padding bg-white">
+                <div class="container">
+                    <div class="text-center">
+                        <span class="section-tagline">Infrastructure</span>
+                        <h2 class="section-title">Built for Holistic Growth</h2>
+                        <p class="section-desc">Our school facilities are custom-designed to provide a stimulating, safe, and positive atmosphere.</p>
+                    </div>
+                    <div class="grid grid-3 infra-feature-list">
+                        <div class="infra-card">
+                            <div class="infra-icon"><i class="fa-solid fa-cubes"></i></div>
+                            <h4>Modern Brick Campus</h4>
+                            <p>Earthquake resistant architectural layout with high ceilings and proper cross-ventilation.</p>
+                        </div>
+                        <div class="infra-card">
+                            <div class="infra-icon"><i class="fa-solid fa-bolt"></i></div>
+                            <h4>Power Backup</h4>
+                            <p>Continuous electricity using silent generator backup arrays, powering smart boards and computer lab tools.</p>
+                        </div>
+                        <div class="infra-card">
+                            <div class="infra-icon"><i class="fa-solid fa-faucet-drip"></i></div>
+                            <h4>Pure Drinking Water</h4>
+                            <p>Dedicated RO purification systems installed across school wings for healthy child health.</p>
+                        </div>
+                    </div>
+
+                    <div class="values-section-box margin-top-lg">
+                        <h3 class="text-center"><i class="fa-solid fa-heart text-gold"></i> Core School Values</h3>
+                        <div class="grid grid-4 text-center values-grid">
+                            <div class="value-item">
+                                <h5>INTEGRITY</h5>
+                                <p>Fostering truthfulness and ethics in actions and academic pursuits.</p>
+                            </div>
+                            <div class="value-item">
+                                <h5>DISCIPLINE</h5>
+                                <p>Nurturing respect for time, teachers, rules, and local environment.</p>
+                            </div>
+                            <div class="value-item">
+                                <h5>EMPATHY</h5>
+                                <p>Encouraging kindness and respect for colleagues and fellow community members.</p>
+                            </div>
+                            <div class="value-item">
+                                <h5>EXCELLENCE</h5>
+                                <p>Striving for continuous improvement in sports, exams, and daily activities.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 3: ADMISSION -->
+        <section id="admission" class="page-view">
+            <div class="subpage-header">
+                <div class="container">
+                    <h2>Admission Portal</h2>
+                    <ul class="breadcrumbs">
+                        <li><a href="#home">Home</a></li>
+                        <li><i class="fa-solid fa-chevron-right"></i></li>
+                        <li>Admission</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section-padding bg-white">
+                <div class="container grid grid-2">
+                    
+                    <!-- Left: Admission Details and Process -->
+                    <div class="admission-guide-block">
+                        <span class="section-tagline">Guidelines</span>
+                        <h2 class="section-title">Admission Process & Criteria</h2>
+                        
+                        <div class="process-timeline">
+                            <div class="timeline-step">
+                                <div class="step-num">1</div>
+                                <div class="step-details">
+                                    <h4>Enquiry & Prospectus</h4>
+                                    <p>Submit a query online or collect the Admission Brochure from the school office at Sirnatand.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-step">
+                                <div class="step-num">2</div>
+                                <div class="step-details">
+                                    <h4>Registration Form</h4>
+                                    <p>Fill out the registration details online (using the form on the right) or drop the offline form at our registration office.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-step">
+                                <div class="step-num">3</div>
+                                <div class="step-details">
+                                    <h4>Verification & Assessment</h4>
+                                    <p>Our academic coordinators will assess basic eligibility criteria. Interactive evaluation tests are scheduled for Classes 1 to 10.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-step">
+                                <div class="step-num">4</div>
+                                <div class="step-details">
+                                    <h4>Document Submission & Fee Payment</h4>
+                                    <p>Once admission is offered, pay the registration fees and upload the necessary records.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Eligibility criteria and documents table -->
+                        <div class="admission-meta-box info-box-card margin-top-md">
+                            <h4><i class="fa-solid fa-circle-info text-gold"></i> Eligibility & Document Checklist</h4>
+                            <ul class="checklist-items">
+                                <li><strong>Nursery:</strong> Minimum age 3 Years by April 1st of academic session.</li>
+                                <li><strong>Class 1:</strong> Minimum age 6 Years.</li>
+                                <li><strong>Required Certificates:</strong> Birth Certificate, Transfer Certificate (TC) from prior recognized school, Aadhaar Card copy, passport sized photos, Marksheet of previous class.</li>
+                            </ul>
+                            <div class="margin-top-sm">
+                                <button class="btn btn-outline btn-sm" onclick="downloadBrochure()"><i class="fa-solid fa-file-pdf"></i> Download Admission Brochure PDF</button>
+                            </div>
+                        </div>
+
+                        <!-- Fee Structure Calculator -->
+                        <div class="fee-calculator-card info-box-card margin-top-md">
+                            <h4><i class="fa-solid fa-calculator text-gold"></i> Interactive Fee Calculator</h4>
+                            <p>Estimate the standard monthly and registration fee components by selecting the desired class range below:</p>
+                            <div class="fee-calc-inputs">
+                                <label for="calc-class-select">Select Class:</label>
+                                <select id="calc-class-select" onchange="calculateFees()">
+                                    <option value="primary">Nursery to UKG</option>
+                                    <option value="elementary" selected>Class 1 to Class 5</option>
+                                    <option value="middle">Class 6 to Class 8</option>
+                                    <option value="high">Class 9 to Class 10</option>
+                                </select>
+                            </div>
+                            <div class="fee-result-display">
+                                <div class="fee-line"><span>Admission Fee (One-Time):</span> <strong id="calc-admission-fee">₹1,500</strong></div>
+                                <div class="fee-line"><span>Monthly Tuition Fee:</span> <strong id="calc-tuition-fee">₹600</strong></div>
+                                <div class="fee-line"><span>Exam Fee (Annual):</span> <strong id="calc-exam-fee">₹500</strong></div>
+                                <div class="fee-total-line"><span>Total Approximate (Initial):</span> <strong id="calc-total-fee" class="text-gold">₹2,600</strong></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Online Application Form -->
+                    <div class="admission-form-wrapper">
+                        <div class="form-container-card">
+                            <h3><i class="fa-solid fa-file-invoice text-gold"></i> Online Admission Form (2026-27)</h3>
+                            <p>Submit this online application. Our representative will contact you within 24 hours.</p>
+                            
+                            <form id="online-admission-form" onsubmit="handleAdmissionSubmit(event)">
+                                <div class="form-group">
+                                    <label for="adm-student-name">Student Full Name *</label>
+                                    <input type="text" id="adm-student-name" required placeholder="Enter student name">
+                                </div>
+
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="adm-class">Class Applying For *</label>
+                                        <select id="adm-class" required>
+                                            <option value="">Select Class</option>
+                                            <option value="Nursery">Nursery</option>
+                                            <option value="LKG">LKG</option>
+                                            <option value="UKG">UKG</option>
+                                            <option value="Class 1">Class 1</option>
+                                            <option value="Class 2">Class 2</option>
+                                            <option value="Class 3">Class 3</option>
+                                            <option value="Class 4">Class 4</option>
+                                            <option value="Class 5">Class 5</option>
+                                            <option value="Class 6">Class 6</option>
+                                            <option value="Class 7">Class 7</option>
+                                            <option value="Class 8">Class 8</option>
+                                            <option value="Class 9">Class 9</option>
+                                            <option value="Class 10">Class 10</option>
+                                        </select>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="adm-dob">Date of Birth *</label>
+                                        <input type="date" id="adm-dob" required>
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="adm-parent-name">Father/Guardian Name *</label>
+                                    <input type="text" id="adm-parent-name" required placeholder="Enter father/guardian name">
+                                </div>
+
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="adm-phone">Contact Mobile Number *</label>
+                                        <input type="tel" id="adm-phone" required pattern="[0-9]{10}" placeholder="10-digit mobile number">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="adm-email">Parent Email ID</label>
+                                        <input type="email" id="adm-email" placeholder="example@email.com">
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="adm-address">Address *</label>
+                                    <textarea id="adm-address" rows="3" required placeholder="Village/Town, PO, PS, Giridih..."></textarea>
+                                </div>
+
+                                <div class="form-group checkbox-group">
+                                    <input type="checkbox" id="adm-declare" required>
+                                    <label for="adm-declare">I declare that all filled information is accurate to the best of my knowledge.</label>
+                                </div>
+
+                                <button type="submit" class="btn btn-gold btn-full"><i class="fa-solid fa-paper-plane"></i> Submit Registration Form</button>
+                            </form>
+                            <div id="admission-form-success" class="form-success-banner hidden">
+                                <i class="fa-solid fa-circle-check"></i>
+                                <h4>Form Submitted Successfully!</h4>
+                                <p>Your Registration Reference is: <strong id="registration-ref-id">UGA2026-9912</strong></p>
+                                <p>Our admission officer will call you shortly on the registered mobile number.</p>
+                            </div>
+                        </div>
+
+                        <!-- Quick Enquiry Form -->
+                        <div class="form-container-card margin-top-md">
+                            <h3><i class="fa-solid fa-circle-question text-gold"></i> Quick Admission Enquiry</h3>
+                            <form id="quick-enquiry-form" onsubmit="handleEnquirySubmit(event)">
+                                <div class="form-group">
+                                    <input type="text" id="enq-name" required placeholder="Your Name *">
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <input type="tel" id="enq-phone" required pattern="[0-9]{10}" placeholder="Mobile *">
+                                    </div>
+                                    <div class="form-group">
+                                        <input type="text" id="enq-class" placeholder="Query Class (e.g. Class 5)">
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <textarea id="enq-message" rows="2" required placeholder="Your Question... *"></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-blue btn-full">Submit Question</button>
+                            </form>
+                            <div id="enquiry-form-success" class="form-success-banner hidden">
+                                <i class="fa-solid fa-circle-check"></i>
+                                <p>Thank you! Your query has been logged.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 4: ACADEMICS -->
+        <section id="academics" class="page-view">
+            <div class="subpage-header">
+                <div class="container">
+                    <h2>Academics & Curriculum</h2>
+                    <ul class="breadcrumbs">
+                        <li><a href="#home">Home</a></li>
+                        <li><i class="fa-solid fa-chevron-right"></i></li>
+                        <li>Academics</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section-padding bg-white">
+                <div class="container">
+                    <div class="academic-intro-box text-center">
+                        <span class="section-tagline">Academic Standards</span>
+                        <h2 class="section-title">State Board Curriculum</h2>
+                        <p class="section-desc">We follow the State Board layout with instruction in English. The subjects are designed to nurture local talent for national competitiveness.</p>
+                    </div>
+
+                    <!-- Curriculum Blocks -->
+                    <div class="grid grid-3 curriculum-grid margin-top-md">
+                        <div class="curriculum-card">
+                            <div class="curr-icon"><i class="fa-solid fa-child"></i></div>
+                            <h3>Primary Wing (Nursery to UKG)</h3>
+                            <p>Playway and Montessori methods to encourage motor skills, alphabet learning, basic numbers, and interactive drawing. Continuous soft assessment.</p>
+                            <ul class="curr-features">
+                                <li>Phonics & Reading</li>
+                                <li>Coloring & Art</li>
+                                <li>Interactive Rhymes</li>
+                                <li>Storytelling sessions</li>
+                            </ul>
+                        </div>
+                        <div class="curriculum-card">
+                            <div class="curr-icon"><i class="fa-solid fa-book-open-reader"></i></div>
+                            <h3>Elementary Wing (Class 1 to 5)</h3>
+                            <p>Introduction to core grammar, mathematical arithmetic, environmental science, and digital tools. Emphasis on verbal English fluency.</p>
+                            <ul class="curr-features">
+                                <li>English Grammar & Lit</li>
+                                <li>Mathematics Fundamentals</li>
+                                <li>EVS & General Science</li>
+                                <li>Computer Theory</li>
+                            </ul>
+                        </div>
+                        <div class="curriculum-card">
+                            <div class="curr-icon"><i class="fa-solid fa-briefcase"></i></div>
+                            <h3>High Wing (Class 6 to 10)</h3>
+                            <p>Intensive preparatory curriculum aligned with board formats. Dedicated science labs and digital class sessions. Pre-Board mock programs.</p>
+                            <ul class="curr-features">
+                                <li>Physics, Chemistry, Biology</li>
+                                <li>Advanced Mathematics</li>
+                                <li>Social Science & Civics</li>
+                                <li>Sanskrit / Hindi Language</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Examination and Teaching Methodology -->
+                    <div class="grid grid-2 margin-top-lg gap-lg">
+                        <div class="methodology-block info-box-card">
+                            <h3><i class="fa-solid fa-graduation-cap text-gold"></i> Teaching Methodology</h3>
+                            <p>Our educators implement modern tools and methodologies to improve conceptual understanding:</p>
+                            <ul class="methods-list">
+                                <li><strong>Activity Based Learning:</strong> Maths and Science concepts are explained with physical models and charts.</li>
+                                <li><strong>Smart Classrooms:</strong> Visual presentations of complex biology and history topics.</li>
+                                <li><strong>English-Speaking Atmosphere:</strong> Constant dialogue checks to build spoken confidence.</li>
+                                <li><strong>Doubt Clearing Sessions:</strong> Dedicated hours after regular school times for students requiring extra focus.</li>
+                            </ul>
+                        </div>
+                        <div class="exams-block info-box-card">
+                            <h3><i class="fa-solid fa-square-poll-horizontal text-gold"></i> Assessment & Examination</h3>
+                            <p>We execute standard, structured evaluation tests throughout the academic cycle to evaluate student progress:</p>
+                            <table class="exam-table">
+                                <thead>
+                                    <tr>
+                                        <th>Term Exam</th>
+                                        <th>Period</th>
+                                        <th>Weightage</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Periodic Assessment I</td>
+                                        <td>July</td>
+                                        <td>20%</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Half-Yearly Examination</td>
+                                        <td>October</td>
+                                        <td>30%</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Periodic Assessment II</td>
+                                        <td>January</td>
+                                        <td>20%</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Annual Examination</td>
+                                        <td>March</td>
+                                        <td>30%</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Academic Calendar Link -->
+                    <div class="academic-calendar-block info-box-card margin-top-md">
+                        <div class="flex-space-between align-center mobile-flex-column">
+                            <div>
+                                <h4><i class="fa-solid fa-calendar-days text-gold"></i> Academic Calendar (Session 2026-2027)</h4>
+                                <p>Download the complete list of holidays, examination dates, parental meets, and sports events.</p>
+                            </div>
+                            <button onclick="downloadCalendar()" class="btn btn-gold"><i class="fa-solid fa-download"></i> Download Calendar (PDF)</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 5: RESULTS -->
+        <section id="results" class="page-view">
+            <div class="subpage-header">
+                <div class="container">
+                    <h2>Academic Results Portal</h2>
+                    <ul class="breadcrumbs">
+                        <li><a href="#home">Home</a></li>
+                        <li><i class="fa-solid fa-chevron-right"></i></li>
+                        <li>Results</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section-padding bg-white">
+                <div class="container">
+                    <div class="grid grid-2">
+                        <!-- Left: Search Form -->
+                        <div class="result-search-box info-box-card">
+                            <h3><i class="fa-solid fa-magnifying-glass text-gold"></i> Find Student Report Card</h3>
+                            <p>Enter the student roll number to view and print the mock report card details instantly.</p>
+                            
+                            <div class="form-group margin-top-sm">
+                                <label for="result-roll-number">Enter Roll Number *</label>
+                                <div class="search-input-wrapper">
+                                    <input type="text" id="result-roll-number" placeholder="e.g. UGA2026001, UGA2026002" class="input-lg">
+                                    <button onclick="searchStudentResult()" class="btn btn-gold"><i class="fa-solid fa-search"></i> Search</button>
+                                </div>
+                                <span class="help-text">Try searching for <strong>UGA2026001</strong> (Class 10 Topper) or <strong>UGA2026002</strong>.</span>
+                            </div>
+
+                            <!-- Result Display Card (Hidden initially) -->
+                            <div id="student-report-card-display" class="report-card-wrapper hidden margin-top-md">
+                                <div class="report-header">
+                                    <h4>UMMED GLOBAL ACADEMY</h4>
+                                    <p class="report-address">Sirnatand, PO Chatro, Giridih, Jharkhand</p>
+                                    <h5>ACADEMIC PROGRESS REPORT</h5>
+                                </div>
+                                <div class="report-meta">
+                                    <p><strong>Student Name:</strong> <span id="rep-name">Rohan Kumar Mahato</span></p>
+                                    <p><strong>Roll Number:</strong> <span id="rep-roll">UGA2026001</span></p>
+                                    <p><strong>Class:</strong> <span id="rep-class">Class 10</span></p>
+                                    <p><strong>Academic Session:</strong> 2025-2026</p>
+                                </div>
+                                <table class="report-marks-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Subject</th>
+                                            <th>Max Marks</th>
+                                            <th>Marks Obtained</th>
+                                            <th>Grade</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="report-table-body">
+                                        <!-- Injected via JS -->
+                                    </tbody>
+                                </table>
+                                <div class="report-footer">
+                                    <div class="report-summary-line">
+                                        <span>Total: <strong id="rep-total">470 / 500</strong></span>
+                                        <span>Percentage: <strong id="rep-percentage">94%</strong></span>
+                                        <span>Status: <strong class="text-green" id="rep-status">PASS (Distinction)</strong></span>
+                                    </div>
+                                    <div class="report-signs">
+                                        <div class="sign-block"><p>Class Teacher Sign</p></div>
+                                        <div class="sign-block"><p>Principal Sign</p></div>
+                                    </div>
+                                </div>
+                                <div class="report-actions margin-top-sm">
+                                    <button class="btn btn-blue btn-sm btn-full" onclick="printReportCard()"><i class="fa-solid fa-print"></i> Print Report Card</button>
+                                </div>
+                            </div>
+                            <div id="result-error-msg" class="form-error-banner hidden margin-top-md">
+                                <i class="fa-solid fa-circle-xmark"></i> Roll number not found. Check the spelling or enter a valid UGA ID.
+                            </div>
+                        </div>
+
+                        <!-- Right: Board Exam Highlights -->
+                        <div class="board-performance-block">
+                            <span class="section-tagline">Academic Milestones</span>
+                            <h2 class="section-title">Board Examination Highlights</h2>
+                            <p>Our school consistently registers top scores in District Giridih board examinations. Our teachers work tirelessly to prepare students for Class 10 assessment matrices.</p>
+                            
+                            <div class="toppers-carousel-preview margin-top-md">
+                                <h4>Our Class 10 Toppers (Previous Session)</h4>
+                                <div class="grid grid-2 gap-sm">
+                                    <div class="topper-card">
+                                        <div class="topper-badge">1st Rank</div>
+                                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=150" alt="Topper Rohan" class="topper-img">
+                                        <h5>Rohan Kumar Mahato</h5>
+                                        <p class="score">94.0% Marks</p>
+                                    </div>
+                                    <div class="topper-card">
+                                        <div class="topper-badge">2nd Rank</div>
+                                        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&q=80&w=150" alt="Topper Priya" class="topper-img">
+                                        <h5>Priya Kumari</h5>
+                                        <p class="score">91.6% Marks</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="download-results-list margin-top-md info-box-card">
+                                <h4><i class="fa-solid fa-file-pdf"></i> Download Merit Lists</h4>
+                                <ul class="download-links">
+                                    <li><a href="#" onclick="alert('Downloading Board Result PDF...')"><i class="fa-solid fa-arrow-down-long"></i> Class 10 Board Toppers List (2025-26)</a></li>
+                                    <li><a href="#" onclick="alert('Downloading Middle School Merit PDF...')"><i class="fa-solid fa-arrow-down-long"></i> Class 8 Performance Summary (2025-26)</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 6: FACULTY -->
+        <section id="faculty" class="page-view">
+            <div class="subpage-header">
+                <div class="container">
+                    <h2>Our Faculty Profiles</h2>
+                    <ul class="breadcrumbs">
+                        <li><a href="#home">Home</a></li>
+                        <li><i class="fa-solid fa-chevron-right"></i></li>
+                        <li>Faculty</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section-padding bg-white">
+                <div class="container">
+                    <div class="text-center">
+                        <span class="section-tagline">Academic Educators</span>
+                        <h2 class="section-title">Dedicated Teaching Staff</h2>
+                        <p class="section-desc">Meet our qualified educators who guide students towards academic heights with dedication and modern teaching tools.</p>
+                        
+                        <!-- Faculty Tabs -->
+                        <div class="faculty-tabs margin-top-md" id="faculty-tabs-container">
+                            <button class="tab-btn active" onclick="filterFaculty('all')">All Departments</button>
+                            <button class="tab-btn" onclick="filterFaculty('Science')">Science & Maths</button>
+                            <button class="tab-btn" onclick="filterFaculty('Languages')">Languages</button>
+                            <button class="tab-btn" onclick="filterFaculty('Social')">Social Science & Others</button>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-3 faculty-grid margin-top-lg" id="faculty-cards-wrapper">
+                        <!-- Populated dynamically via JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 7: GALLERY -->
+        <section id="gallery" class="page-view">
+            <div class="subpage-header">
+                <div class="container">
+                    <h2>School Gallery</h2>
+                    <ul class="breadcrumbs">
+                        <li><a href="#home">Home</a></li>
+                        <li><i class="fa-solid fa-chevron-right"></i></li>
+                        <li>Gallery</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section-padding bg-white">
+                <div class="container">
+                    <div class="text-center">
+                        <span class="section-tagline">Memories</span>
+                        <h2 class="section-title">Glimpses of Ummed Global</h2>
+                        <p class="section-desc">Explore snapshots of school infrastructure, science lab experiments, sports celebrations, and cultural festivals.</p>
+                        
+                        <!-- Gallery Tabs -->
+                        <div class="gallery-tabs margin-top-md">
+                            <button class="tab-btn active" onclick="filterGallery('all')">All Images</button>
+                            <button class="tab-btn" onclick="filterGallery('events')">Events & Activities</button>
+                            <button class="tab-btn" onclick="filterGallery('campus')">Campus & Labs</button>
+                            <button class="tab-btn" onclick="filterGallery('sports')">Sports</button>
+                        </div>
+                    </div>
+
+                    <!-- Gallery Grid -->
+                    <div class="gallery-grid-main margin-top-lg" id="gallery-items-wrapper">
+                        <!-- Populated dynamically via JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 8: FACILITIES -->
+        <section id="facilities" class="page-view">
+            <div class="subpage-header">
+                <div class="container">
+                    <h2>Campus Facilities</h2>
+                    <ul class="breadcrumbs">
+                        <li><a href="#home">Home</a></li>
+                        <li><i class="fa-solid fa-chevron-right"></i></li>
+                        <li>Facilities</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section-padding bg-white">
+                <div class="container">
+                    <div class="text-center">
+                        <span class="section-tagline">Infrastructure</span>
+                        <h2 class="section-title">Designed for Excellence</h2>
+                        <p class="section-desc">We offer modern amenities that ensure a comprehensive learning environment for rural Jharkhand students.</p>
+                    </div>
+
+                    <div class="grid grid-3 facilities-full-grid margin-top-lg">
+                        <div class="facility-card-full">
+                            <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&q=80&w=400" alt="Smart Classroom" class="fac-img">
+                            <div class="fac-details">
+                                <h3><i class="fa-solid fa-chalkboard text-gold"></i> Smart Classrooms</h3>
+                                <p>Classrooms equipped with audio-visual setups, digital screens, and interactive slides to simplify complicated science and mathematics concepts.</p>
+                            </div>
+                        </div>
+
+                        <div class="facility-card-full">
+                            <img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&q=80&w=400" alt="Library" class="fac-img">
+                            <div class="fac-details">
+                                <h3><i class="fa-solid fa-book-open text-gold"></i> Rich Library</h3>
+                                <p>An extensive database of course textbooks, science journals, reference guides, and English storybooks to foster child reading habits.</p>
+                            </div>
+                        </div>
+
+                        <div class="facility-card-full">
+                            <img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?auto=format&fit=crop&q=80&w=400" alt="Computer Lab" class="fac-img">
+                            <div class="fac-details">
+                                <h3><i class="fa-solid fa-desktop text-gold"></i> Computer Lab</h3>
+                                <p>Equipped with high-performance desktop installations and structured offline/online coding tutorials to teach basic office and internet applications.</p>
+                            </div>
+                        </div>
+
+                        <div class="facility-card-full">
+                            <img src="https://images.unsplash.com/photo-1518156677180-95a2893f3e9f?auto=format&fit=crop&q=80&w=400" alt="Science Lab" class="fac-img">
+                            <div class="fac-details">
+                                <h3><i class="fa-solid fa-flask text-gold"></i> Integrated Science Lab</h3>
+                                <p>Equipped chemistry, physics, and biology equipment for performing curriculum-stipulated practical trials and demonstration sessions.</p>
+                            </div>
+                        </div>
+
+                        <div class="facility-card-full">
+                            <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&q=80&w=400" alt="Sports Ground" class="fac-img">
+                            <div class="fac-details">
+                                <h3><i class="fa-solid fa-baseball-bat-ball text-gold"></i> Sports Ground</h3>
+                                <p>Large open play arena featuring badminton boundaries, football setups, cricket pitches, and outdoor sports equipment sets.</p>
+                            </div>
+                        </div>
+
+                        <div class="facility-card-full">
+                            <img src="https://images.unsplash.com/photo-1557223562-6c77ef16210f?auto=format&fit=crop&q=80&w=400" alt="Transportation" class="fac-img">
+                            <div class="fac-details">
+                                <h3><i class="fa-solid fa-bus text-gold"></i> Safe Transportation</h3>
+                                <p>Equipped school bus routes linking local villages to the Sirnatand campus for convenient student pickup and drop operations.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 9: STUDENT CORNER -->
+        <section id="student-corner" class="page-view">
+            <div class="subpage-header">
+                <div class="container">
+                    <h2>Student Corner</h2>
+                    <ul class="breadcrumbs">
+                        <li><a href="#home">Home</a></li>
+                        <li><i class="fa-solid fa-chevron-right"></i></li>
+                        <li>Student Corner</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section-padding bg-white">
+                <div class="container grid grid-2">
+                    <!-- Left: Daily Homework & Syllabus -->
+                    <div class="homework-syllabus-block">
+                        <span class="section-tagline">Daily Assignments</span>
+                        <h2 class="section-title">Homework & Study Material</h2>
+                        <p>Access school study content. Download files directly below. Log in to the Student Portal to see customized dashboards.</p>
+                        
+                        <div class="homework-feed-card info-box-card margin-top-md">
+                            <h4><i class="fa-solid fa-pen-nib text-gold"></i> Latest Classroom Homework</h4>
+                            <div class="hw-item">
+                                <span class="hw-meta">Class 10 | Mathematics | Date: Today</span>
+                                <p>Solve Quadratic Equations Exercise 4.2: Problems 1 to 5. Show detailed steps in homework notebooks.</p>
+                            </div>
+                            <div class="hw-item">
+                                <span class="hw-meta">Class 8 | Science | Date: Today</span>
+                                <p>Read Chapter 5 (Coal & Petroleum) and complete the definitions of fractional distillation in sheets.</p>
+                            </div>
+                            <div class="hw-item">
+                                <span class="hw-meta">Class 5 | English | Date: Yesterday</span>
+                                <p>Write a short 150-word paragraph describing 'A Rainy Day in Giridih'. Pay attention to adjective rules.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Download center -->
+                    <div class="download-center-block info-box-card">
+                        <h3><i class="fa-solid fa-download text-gold"></i> Download Center</h3>
+                        <p>Select the category of school resource to load download documents:</p>
+                        
+                        <table class="download-table margin-top-sm">
+                            <thead>
+                                <tr>
+                                    <th>Resource Name</th>
+                                    <th>Class</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Class 10 Syllabus (Board Format)</td>
+                                    <td>Class 10</td>
+                                    <td><button class="btn btn-outline btn-xs" onclick="alert('Downloading Class 10 Syllabus PDF...')"><i class="fa-solid fa-file-arrow-down"></i> PDF</button></td>
+                                </tr>
+                                <tr>
+                                    <td>Holiday Homework Assignment (Summer)</td>
+                                    <td>All Classes</td>
+                                    <td><button class="btn btn-outline btn-xs" onclick="alert('Downloading Summer Homework PDF...')"><i class="fa-solid fa-file-arrow-down"></i> PDF</button></td>
+                                </tr>
+                                <tr>
+                                    <td>Term-I Examination Timetable</td>
+                                    <td>Nursery to 10</td>
+                                    <td><button class="btn btn-outline btn-xs" onclick="alert('Downloading Timetable PDF...')"><i class="fa-solid fa-file-arrow-down"></i> PDF</button></td>
+                                </tr>
+                                <tr>
+                                    <td>Mock Science Experiment Guideline</td>
+                                    <td>Class 9 & 10</td>
+                                    <td><button class="btn btn-outline btn-xs" onclick="alert('Downloading Experiment Guidelines PDF...')"><i class="fa-solid fa-file-arrow-down"></i> PDF</button></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 10: PARENT CORNER -->
+        <section id="parent-corner" class="page-view">
+            <div class="subpage-header">
+                <div class="container">
+                    <h2>Parent Corner</h2>
+                    <ul class="breadcrumbs">
+                        <li><a href="#home">Home</a></li>
+                        <li><i class="fa-solid fa-chevron-right"></i></li>
+                        <li>Parent Corner</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section-padding bg-white">
+                <div class="container grid grid-2">
+                    
+                    <!-- Left: Notices Board -->
+                    <div class="parent-notices-block">
+                        <span class="section-tagline">School Desk</span>
+                        <h2 class="section-title">Official Circulars & Notices</h2>
+                        <p>Below is the list of official school administration notices. Please review updates regularly.</p>
+                        
+                        <div class="notices-list-wrapper margin-top-md" id="parent-notices-board-list">
+                            <!-- Dynamic notices are loaded here -->
+                        </div>
+                    </div>
+
+                    <!-- Right: Parent Portal Info & Attendance FAQ -->
+                    <div class="parent-faq-info">
+                        <div class="info-box-card">
+                            <h3><i class="fa-solid fa-circle-exclamation text-gold"></i> Parental Guidelines</h3>
+                            <p>We believe that parents play an instrumental role in shaping student futures. We expect parents to check school updates, ensure 75% student attendance, and support children during home study schedules.</p>
+                        </div>
+
+                        <div class="info-box-card margin-top-md">
+                            <h3><i class="fa-solid fa-indian-rupee-sign text-gold"></i> Online Fee Payment Information</h3>
+                            <p>Monthly school fees can be cleared securely using our portal gateway. Click the button below to view current instructions and access the mock payment gate.</p>
+                            <button onclick="openModal('online-fee-payment-modal')" class="btn btn-gold btn-full margin-top-sm"><i class="fa-solid fa-credit-card"></i> Proceed to Online Fee Payment</button>
+                        </div>
+
+                        <div class="info-box-card margin-top-md">
+                            <h3><i class="fa-solid fa-school-flag text-gold"></i> School Hours</h3>
+                            <ul class="school-hours-list">
+                                <li><strong>Summer Hours (Apr - Sep):</strong> 07:30 AM to 01:30 PM</li>
+                                <li><strong>Winter Hours (Oct - Mar):</strong> 08:30 AM to 02:30 PM</li>
+                                <li><strong>Office Enquiry Hours:</strong> 09:00 AM to 03:00 PM</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 11: NEWS & EVENTS -->
+        <section id="news-events" class="page-view">
+            <div class="subpage-header">
+                <div class="container">
+                    <h2>News & Event Updates</h2>
+                    <ul class="breadcrumbs">
+                        <li><a href="#home">Home</a></li>
+                        <li><i class="fa-solid fa-chevron-right"></i></li>
+                        <li>News & Events</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section-padding bg-white">
+                <div class="container grid grid-2">
+                    <!-- News Feed Box -->
+                    <div class="news-events-panel">
+                        <span class="section-tagline">Media Updates</span>
+                        <h2 class="section-title">Latest School News</h2>
+                        
+                        <div class="news-timeline-full margin-top-md" id="news-timeline-full-list">
+                            <!-- Populated dynamically via JS -->
+                        </div>
+                    </div>
+
+                    <!-- Events Calendar -->
+                    <div class="news-events-panel">
+                        <span class="section-tagline">Academic Calendar</span>
+                        <h2 class="section-title">Upcoming Event Highlights</h2>
+                        
+                        <div class="events-list-full margin-top-md" id="events-list-full-list">
+                            <!-- Populated dynamically via JS -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 12: CONTACT US -->
+        <section id="contact" class="page-view">
+            <div class="subpage-header">
+                <div class="container">
+                    <h2>Contact Our Campus</h2>
+                    <ul class="breadcrumbs">
+                        <li><a href="#home">Home</a></li>
+                        <li><i class="fa-solid fa-chevron-right"></i></li>
+                        <li>Contact Us</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section-padding bg-white">
+                <div class="container grid grid-2">
+                    <!-- Contact Form Card -->
+                    <div class="form-container-card">
+                        <h3><i class="fa-solid fa-envelope-open-text text-gold"></i> Send us a Message</h3>
+                        <p>Fill out the contact query form. Our administration desk will revert via email or mobile.</p>
+                        
+                        <form id="campus-contact-form" onsubmit="handleContactSubmit(event)">
+                            <div class="form-group">
+                                <label for="cnt-name">Your Full Name *</label>
+                                <input type="text" id="cnt-name" required placeholder="Enter full name">
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="cnt-phone">Mobile Number *</label>
+                                    <input type="tel" id="cnt-phone" required pattern="[0-9]{10}" placeholder="10-digit number">
+                                </div>
+                                <div class="form-group">
+                                    <label for="cnt-email">Email Address</label>
+                                    <input type="email" id="cnt-email" placeholder="example@domain.com">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="cnt-subject">Subject *</label>
+                                <input type="text" id="cnt-subject" required placeholder="Query Subject (e.g. Class 6 Admission)">
+                            </div>
+                            <div class="form-group">
+                                <label for="cnt-message">Message *</label>
+                                <textarea id="cnt-message" rows="4" required placeholder="Describe your question or message..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-blue btn-full"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+                        </form>
+                        <div id="contact-form-success" class="form-success-banner hidden">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <h4>Message Sent Successfully!</h4>
+                            <p>Thank you. Your enquiry reference is <strong id="contact-ref-id">UGA-MSG-9921</strong>. We will contact you soon.</p>
+                        </div>
+                    </div>
+
+                    <!-- Contact Details, WhatsApp Chat & Location IFrame Mock -->
+                    <div class="contact-details-panel">
+                        <span class="section-tagline">Get In Touch</span>
+                        <h2 class="section-title">Ummed Global Academy</h2>
+                        
+                        <div class="contact-card-list margin-top-md">
+                            <div class="contact-detail-card">
+                                <div class="icon-circle"><i class="fa-solid fa-location-dot"></i></div>
+                                <div>
+                                    <h4>Campus Address</h4>
+                                    <p>At Sirnatand, PO Chatro, PS Deori, Dist Giridih, Jharkhand, India - PIN 815314</p>
+                                </div>
+                            </div>
+                            <div class="contact-detail-card">
+                                <div class="icon-circle"><i class="fa-solid fa-phone"></i></div>
+                                <div>
+                                    <h4>Admission Helpline</h4>
+                                    <p>+91 99551 88005</p>
+                                </div>
+                            </div>
+                            <div class="contact-detail-card">
+                                <div class="icon-circle"><i class="fa-solid fa-envelope"></i></div>
+                                <div>
+                                    <h4>Email Support</h4>
+                                    <p>info@ummedglobal.edu.in / admissions@ummedglobal.edu.in</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- WhatsApp Floating Chat Trigger -->
+                        <div class="whatsapp-btn-wrapper margin-top-md info-box-card text-center">
+                            <h4><i class="fa-brands fa-whatsapp text-green"></i> Support Chat via WhatsApp</h4>
+                            <p>Chat directly with our academic counselor on WhatsApp for instant assistance.</p>
+                            <a href="https://wa.me/919955188005?text=Hello%20Ummed%20Global%20Academy,%20I%20have%20an%20admission%20enquiry." target="_blank" class="btn btn-whatsapp margin-top-sm"><i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp</a>
+                        </div>
+
+                        <!-- Maps Embed Iframe Mock -->
+                        <div class="google-maps-mockup margin-top-md">
+                            <h4><i class="fa-solid fa-map-location-dot text-gold"></i> Campus Location Map</h4>
+                            <div class="map-iframe-container">
+                                <!-- Modern, styled vector layout mimicking map coordinates for Sirnatand, Giridih -->
+                                <div class="map-placeholder-content">
+                                    <i class="fa-solid fa-map-pin map-pin-glow"></i>
+                                    <h5>Ummed Global Academy</h5>
+                                    <p>At Sirnatand, Giridih, Jharkhand</p>
+                                    <span class="gps-coords">GPS: 24.3621° N, 86.2114° E</span>
+                                    <a href="https://maps.google.com/?q=Sirnatand+Deori+Giridih+Jharkhand" target="_blank" class="btn btn-outline btn-xs"><i class="fa-solid fa-up-right-from-square"></i> Open Google Maps</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+        <div class="container footer-content-grid">
+            <div class="footer-col branding-col">
+                <a href="#home" class="footer-logo-area">
+                    <img src="logo.png" alt="Ummed Global Academy Logo" class="footer-logo">
+                    <div>
+                        <h3>UMMED GLOBAL ACADEMY</h3>
+                        <p class="tagline">Inspiring Excellence, Building Futures</p>
+                    </div>
+                </a>
+                <p class="footer-desc">A premium English medium academy providing structured academic, science, and computer classes from Nursery to Class 10 in Giridih district, Jharkhand.</p>
+                <div class="footer-socials">
+                    <a href="https://facebook.com" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="https://twitter.com" target="_blank" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="https://youtube.com" target="_blank" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col links-col">
+                <h4>Useful Links</h4>
+                <ul>
+                    <li><a href="#about"><i class="fa-solid fa-chevron-right"></i> About Our School</a></li>
+                    <li><a href="#admission"><i class="fa-solid fa-chevron-right"></i> Admission Process</a></li>
+                    <li><a href="#academics"><i class="fa-solid fa-chevron-right"></i> Class Curriculum</a></li>
+                    <li><a href="#results"><i class="fa-solid fa-chevron-right"></i> Check Board Results</a></li>
+                    <li><a href="#facilities"><i class="fa-solid fa-chevron-right"></i> Infrastructure & Labs</a></li>
+                    <li><a href="#contact"><i class="fa-solid fa-chevron-right"></i> Contact Campus</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col links-col">
+                <h4>Corners & Forms</h4>
+                <ul>
+                    <li><a href="#student-corner"><i class="fa-solid fa-chevron-right"></i> Student Homework</a></li>
+                    <li><a href="#parent-corner"><i class="fa-solid fa-chevron-right"></i> Notices & Circulars</a></li>
+                    <li><a href="#gallery"><i class="fa-solid fa-chevron-right"></i> School Photo Gallery</a></li>
+                    <li><a href="#" onclick="openModal('online-fee-payment-modal'); return false;"><i class="fa-solid fa-chevron-right"></i> Online Fee Payment</a></li>
+                    <li><a href="#" onclick="openModal('student-login-modal'); return false;"><i class="fa-solid fa-chevron-right"></i> Student Login Panel</a></li>
+                    <li><a href="#" onclick="openModal('teacher-login-modal'); return false;"><i class="fa-solid fa-chevron-right"></i> Teacher Login Panel</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col address-col">
+                <h4>Campus Info</h4>
+                <p><i class="fa-solid fa-location-dot text-gold"></i> At Sirnatand, PO Chatro, PS Deori, Dist Giridih, Jharkhand - 815314, India</p>
+                <p><i class="fa-solid fa-phone text-gold"></i> +91 99551 88005</p>
+                <p><i class="fa-solid fa-envelope text-gold"></i> info@ummedglobal.edu.in</p>
+                <div class="board-badge">State Board | English Medium</div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom text-center">
+            <div class="container flex-space-between mobile-flex-column">
+                <p>&copy; 2026 Ummed Global Academy. All Rights Reserved.</p>
+                <p>Designed with <i class="fa-solid fa-heart text-red"></i> for Rural Educational Excellence</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- STICKY WHATSAPP FLOAT BUTTON -->
+    <a href="https://wa.me/919955188005?text=Hello%20Ummed%20Global%20Academy" target="_blank" class="whatsapp-float-btn" aria-label="Chat on WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span class="float-tooltip">Chat with Admissions Desk</span>
+    </a>
+
+    <!-- ==================== MODALS & PORTAL DISPLAYS ==================== -->
+
+    <!-- MODAL 1: STUDENT LOGIN -->
+    <div id="student-login-modal" class="modal-overlay">
+        <div class="modal-card">
+            <button onclick="closeModal('student-login-modal')" class="modal-close-btn">&times;</button>
+            <div class="modal-header">
+                <h3><i class="fa-solid fa-user-graduate text-gold"></i> Student Login Portal</h3>
+                <p>Access your marks, homework assignments, and attendance logs.</p>
+            </div>
+            <form id="student-login-form" onsubmit="handleStudentLogin(event)">
+                <div class="form-group">
+                    <label for="std-uid">Student Enrollment ID</label>
+                    <input type="text" id="std-uid" required placeholder="e.g. UGA-2026-01" class="input-lg">
+                </div>
+                <div class="form-group">
+                    <label for="std-pwd">Password</label>
+                    <input type="password" id="std-pwd" required placeholder="••••••••" class="input-lg">
+                </div>
+                <button type="submit" class="btn btn-blue btn-full btn-lg">Log In</button>
+            </form>
+            <div class="modal-footer-info">
+                <span class="help-text">Try login with Enrollment ID: <strong>UGA-2026-01</strong> and Password: <strong>student123</strong></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 1.1: STUDENT DASHBOARD (NESTED DYNAMIC CONTAINER) -->
+    <div id="student-dashboard-overlay" class="modal-overlay dashboard-overlay">
+        <div class="dashboard-card modal-card">
+            <button onclick="closeModal('student-dashboard-overlay')" class="modal-close-btn">&times;</button>
+            <div class="dashboard-header">
+                <div class="flex-align-center">
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=150" alt="Student Profile" class="dashboard-profile-img">
+                    <div>
+                        <h3 id="std-dash-name">Rohan Kumar Mahato</h3>
+                        <p id="std-dash-class">Class 10 | Roll No: UGA2026001</p>
+                    </div>
+                </div>
+                <button class="btn btn-outline btn-xs" onclick="logoutStudent()"><i class="fa-solid fa-sign-out-alt"></i> Logout</button>
+            </div>
+            <div class="dashboard-grid grid grid-3 margin-top-md">
+                <div class="dash-widget info-box-card">
+                    <h4><i class="fa-solid fa-calendar-check text-green"></i> Attendance</h4>
+                    <div class="widget-large-text">96.5%</div>
+                    <p class="help-text">Excellent attendance record.</p>
+                </div>
+                <div class="dash-widget info-box-card">
+                    <h4><i class="fa-solid fa-indian-rupee-sign text-orange"></i> Fee Status</h4>
+                    <div class="widget-large-text">₹0.00</div>
+                    <p class="help-text text-green"><i class="fa-solid fa-circle-check"></i> All fees paid for this term.</p>
+                </div>
+                <div class="dash-widget info-box-card">
+                    <h4><i class="fa-solid fa-award text-gold"></i> Class Rank</h4>
+                    <div class="widget-large-text">#1</div>
+                    <p class="help-text">Keep up the brilliant work!</p>
+                </div>
+            </div>
+            <div class="dashboard-hw-list margin-top-md info-box-card">
+                <h4><i class="fa-solid fa-list-check text-gold"></i> Your Pending Assignments</h4>
+                <table class="dashboard-table">
+                    <thead>
+                        <tr>
+                            <th>Subject</th>
+                            <th>Topic</th>
+                            <th>Deadline</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Mathematics</td>
+                            <td>Solve Quadratic Equations Exercise 4.2</td>
+                            <td>Tomorrow</td>
+                            <td><span class="badge badge-orange">Pending</span></td>
+                        </tr>
+                        <tr>
+                            <td>Science</td>
+                            <td>Read Chapter 5 definitions</td>
+                            <td>In 2 Days</td>
+                            <td><span class="badge badge-orange">Pending</span></td>
+                        </tr>
+                        <tr>
+                            <td>English</td>
+                            <td>Descriptive Paragraph Paragraph on 'Rainy Day'</td>
+                            <td>Completed</td>
+                            <td><span class="badge badge-green">Submitted</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 2: TEACHER LOGIN -->
+    <div id="teacher-login-modal" class="modal-overlay">
+        <div class="modal-card">
+            <button onclick="closeModal('teacher-login-modal')" class="modal-close-btn">&times;</button>
+            <div class="modal-header">
+                <h3><i class="fa-solid fa-user-tie text-gold"></i> Teacher Portal</h3>
+                <p>Post class homework, enter term marks, and review admission enquiries.</p>
+            </div>
+            <form id="teacher-login-form" onsubmit="handleTeacherLogin(event)">
+                <div class="form-group">
+                    <label for="tch-uid">Teacher Staff ID</label>
+                    <input type="text" id="tch-uid" required placeholder="e.g. UGA-TCH-01" class="input-lg">
+                </div>
+                <div class="form-group">
+                    <label for="tch-pwd">Password</label>
+                    <input type="password" id="tch-pwd" required placeholder="••••••••" class="input-lg">
+                </div>
+                <button type="submit" class="btn btn-blue btn-full btn-lg">Log In</button>
+            </form>
+            <div class="modal-footer-info">
+                <span class="help-text">Try login with Staff ID: <strong>UGA-TCH-01</strong> and Password: <strong>teacher123</strong></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 2.1: TEACHER DASHBOARD (NESTED DYNAMIC CONTAINER) -->
+    <div id="teacher-dashboard-overlay" class="modal-overlay dashboard-overlay">
+        <div class="dashboard-card modal-card">
+            <button onclick="closeModal('teacher-dashboard-overlay')" class="modal-close-btn">&times;</button>
+            <div class="dashboard-header">
+                <div class="flex-align-center">
+                    <img src="principal.png" alt="Principal Profile" class="dashboard-profile-img">
+                    <div>
+                        <h3 id="tch-dash-name">Ashin Ansari</h3>
+                        <p id="tch-dash-role">Principal | Ummed Global Academy</p>
+                    </div>
+                </div>
+                <button class="btn btn-outline btn-xs" onclick="logoutTeacher()"><i class="fa-solid fa-sign-out-alt"></i> Logout</button>
+            </div>
+            
+            <div class="dashboard-tabs margin-top-md">
+                <button class="tab-btn active" id="tch-tab-hw" onclick="switchTeacherTab('hw')">Post Homework</button>
+                <button class="tab-btn" id="tch-tab-marks" onclick="switchTeacherTab('marks')">Manage Term Marks</button>
+            </div>
+
+            <!-- Panel 1: Post Homework -->
+            <div id="tch-panel-hw" class="teacher-dash-panel margin-top-sm">
+                <form id="post-homework-form" onsubmit="handlePostHomework(event)" class="info-box-card">
+                    <h4><i class="fa-solid fa-plus text-gold"></i> Create New Class Assignment</h4>
+                    <div class="form-row margin-top-sm">
+                        <div class="form-group">
+                            <label for="hw-post-class">Target Class</label>
+                            <select id="hw-post-class" required>
+                                <option value="Class 10">Class 10</option>
+                                <option value="Class 9">Class 9</option>
+                                <option value="Class 8">Class 8</option>
+                                <option value="Class 7">Class 7</option>
+                                <option value="Class 6">Class 6</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="hw-post-subject">Subject</label>
+                            <input type="text" id="hw-post-subject" required placeholder="e.g. Science, Mathematics">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="hw-post-desc">Assignment details</label>
+                        <textarea id="hw-post-desc" rows="3" required placeholder="Write details here..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-gold btn-full">Post Assignment to Corner</button>
+                </form>
+            </div>
+
+            <!-- Panel 2: Manage Marks -->
+            <div id="tch-panel-marks" class="teacher-dash-panel margin-top-sm hidden">
+                <div class="info-box-card">
+                    <h4><i class="fa-solid fa-edit text-gold"></i> Modify Student Marks (Class 10)</h4>
+                    <p class="help-text">Update the marks of students for the term exam display. Results are updated in real-time.</p>
+                    <table class="dashboard-table margin-top-sm">
+                        <thead>
+                            <tr>
+                                <th>Student Roll</th>
+                                <th>Name</th>
+                                <th>Maths Marks (Max 100)</th>
+                                <th>Science Marks (Max 100)</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>UGA2026001</td>
+                                <td>Rohan Kumar Mahato</td>
+                                <td><input type="number" id="marks-math-1" value="98" min="0" max="100" class="input-inline"></td>
+                                <td><input type="number" id="marks-sci-1" value="95" min="0" max="100" class="input-inline"></td>
+                                <td><button onclick="updateMarks('UGA2026001', 1)" class="btn btn-blue btn-xs">Save</button></td>
+                            </tr>
+                            <tr>
+                                <td>UGA2026002</td>
+                                <td>Priya Kumari</td>
+                                <td><input type="number" id="marks-math-2" value="92" min="0" max="100" class="input-inline"></td>
+                                <td><input type="number" id="marks-sci-2" value="94" min="0" max="100" class="input-inline"></td>
+                                <td><button onclick="updateMarks('UGA2026002', 2)" class="btn btn-blue btn-xs">Save</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 3: ONLINE FEE PAYMENT -->
+    <div id="online-fee-payment-modal" class="modal-overlay">
+        <div class="modal-card">
+            <button onclick="closeModal('online-fee-payment-modal')" class="modal-close-btn">&times;</button>
+            <div class="modal-header">
+                <h3><i class="fa-solid fa-indian-rupee-sign text-gold"></i> School Fee Payment</h3>
+                <p>Secure online school fee clearance portal mockup.</p>
+            </div>
+            
+            <form id="online-fee-payment-form" onsubmit="handleFeePaymentSubmit(event)">
+                <div class="form-group">
+                    <label for="pay-roll">Student Roll / Registration ID *</label>
+                    <input type="text" id="pay-roll" required placeholder="e.g. UGA2026001" class="input-lg">
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="pay-month">Payment Month *</label>
+                        <select id="pay-month" required>
+                            <option value="April 2026">April 2026</option>
+                            <option value="May 2026">May 2026</option>
+                            <option value="June 2026">June 2026</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="pay-amount">Amount (INR) *</label>
+                        <input type="number" id="pay-amount" required value="600" class="input-lg">
+                    </div>
+                </div>
+                <div class="payment-method-selector margin-top-sm">
+                    <p>Select Payment Method:</p>
+                    <div class="grid grid-3 payment-methods">
+                        <label class="pay-method-card">
+                            <input type="radio" name="pay-method" value="UPI" checked>
+                            <span><i class="fa-solid fa-mobile-screen"></i> UPI (BHIM/GPay)</span>
+                        </label>
+                        <label class="pay-method-card">
+                            <input type="radio" name="pay-method" value="Card">
+                            <span><i class="fa-solid fa-credit-card"></i> Debit/Credit Card</span>
+                        </label>
+                        <label class="pay-method-card">
+                            <input type="radio" name="pay-method" value="Netbanking">
+                            <span><i class="fa-solid fa-building-columns"></i> Net Banking</span>
+                        </label>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-gold btn-full btn-lg margin-top-md">Proceed to Secure Gateway</button>
+            </form>
+            
+            <div id="fee-payment-success" class="form-success-banner hidden">
+                <i class="fa-solid fa-circle-check"></i>
+                <h4>Transaction Approved!</h4>
+                <p>Fee payment of <strong id="pay-out-amt">₹600</strong> has been successfully processed.</p>
+                <p>Receipt Reference: <strong>UGA-TXN-2026-8819</strong></p>
+                <p>A confirmation copy has been sent to your registered parent contact.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 4: ADMIN DASHBOARD -->
+    <div id="admin-dashboard-modal" class="modal-overlay">
+        <div class="modal-card admin-dashboard-card">
+            <button onclick="closeModal('admin-dashboard-modal')" class="modal-close-btn">&times;</button>
+            
+            <div class="dashboard-header">
+                <h3><i class="fa-solid fa-gauge-high text-gold"></i> Dynamic Content Control Center (Admin Panel)</h3>
+                <p>Track admission forms, manage circular notices, and look up queries.</p>
+            </div>
+
+            <div class="admin-grid grid grid-4 margin-top-md text-center">
+                <div class="admin-stat-widget info-box-card">
+                    <h4>Total Admissions</h4>
+                    <div class="admin-number" id="adm-count-badge">2</div>
+                </div>
+                <div class="admin-stat-widget info-box-card">
+                    <h4>Active Inquiries</h4>
+                    <div class="admin-number" id="enq-count-badge">1</div>
+                </div>
+                <div class="admin-stat-widget info-box-card">
+                    <h4>Contact Logs</h4>
+                    <div class="admin-number" id="contact-count-badge">1</div>
+                </div>
+                <div class="admin-stat-widget info-box-card">
+                    <h4>Total Circulars</h4>
+                    <div class="admin-number" id="notice-count-badge">3</div>
+                </div>
+            </div>
+
+            <!-- Content Tabs -->
+            <div class="admin-tabs-nav margin-top-md">
+                <button class="tab-btn active" id="adm-btn-admissions" onclick="switchAdminTab('admissions')">Admission Forms</button>
+                <button class="tab-btn" id="adm-btn-notices" onclick="switchAdminTab('notices')">Manage Notices</button>
+                <button class="tab-btn" id="adm-btn-logs" onclick="switchAdminTab('logs')">Contact Messages</button>
+            </div>
+
+            <!-- Admissions Subpanel -->
+            <div id="admin-panel-admissions" class="admin-subpanel margin-top-sm">
+                <div class="info-box-card">
+                    <h4>Submitted Admission Forms (Real-time updates)</h4>
+                    <table class="dashboard-table margin-top-sm">
+                        <thead>
+                            <tr>
+                                <th>Ref ID</th>
+                                <th>Student Name</th>
+                                <th>Class</th>
+                                <th>Parent Name</th>
+                                <th>Mobile</th>
+                                <th>Location</th>
+                            </tr>
+                        </thead>
+                        <tbody id="admin-admissions-table-body">
+                            <!-- Injected dynamically -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Notices Subpanel -->
+            <div id="admin-panel-notices" class="admin-subpanel margin-top-sm hidden">
+                <div class="info-box-card">
+                    <h4>Add / Publish New Campus Notice</h4>
+                    <form id="admin-add-notice-form" onsubmit="handlePublishNotice(event)" class="margin-top-sm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="adm-notice-title">Notice Title *</label>
+                                <input type="text" id="adm-notice-title" required placeholder="e.g. Science Exhibition Registration">
+                            </div>
+                            <div class="form-group">
+                                <label for="adm-notice-date">Notice Date *</label>
+                                <input type="date" id="adm-notice-date" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="adm-notice-body">Content Description *</label>
+                            <textarea id="adm-notice-body" rows="2" required placeholder="Write details here..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-gold"><i class="fa-solid fa-bullhorn"></i> Publish Notice</button>
+                    </form>
+
+                    <h4 class="margin-top-md">Current Active Notices</h4>
+                    <table class="dashboard-table margin-top-sm">
+                        <thead>
+                            <tr>
+                                <th>Date</th>
+                                <th>Notice Title</th>
+                                <th>Description</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="admin-notices-table-body">
+                            <!-- Injected dynamically -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Contact Messages Log -->
+            <div id="admin-panel-logs" class="admin-subpanel margin-top-sm hidden">
+                <div class="info-box-card">
+                    <h4>Visitor Contact Log</h4>
+                    <table class="dashboard-table margin-top-sm">
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Mobile</th>
+                                <th>Subject</th>
+                                <th>Message</th>
+                            </tr>
+                        </thead>
+                        <tbody id="admin-contacts-table-body">
+                            <!-- Injected dynamically -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript Files -->
+    <script src="app.js"></script>
+</body>
+</html>
